@@ -10,5 +10,3 @@
 - 💬 Ask me about **coding problems**
 
 - 📫 How to reach me **adrien.colombier@epitech.eu**
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pixday&" alt="pixday" /></p>
