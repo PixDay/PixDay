@@ -3,9 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=pixday&label=Profile%20views&color=0e75b6&style=flat" alt="pixday" /> </p>
 
-- 🔭 I’m currently working on **cyber security project**
-
-- 🌱 I’m currently learning **Russian**
+- 🔭 I’m currently working as **Frontend Freelance Expert**
 
 - 💬 Ask me about **coding problems**
 
